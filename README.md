@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">My name is Harley. I’m a software engineering student from Brazil, and I’m working to become the best version of myself.</p>
+<p align="left">My name is Harley i'm 20 years old. I’m a software engineering student from Brazil, and I’m working to become the best version of myself.</p>
 
 ###
 

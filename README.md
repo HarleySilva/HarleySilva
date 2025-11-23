@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">🏫 Studying Systems Analysis and Development at <a href="https://www.vemprafam.com.br/" target="_blank">FAM</a><br>📚 Currently learning .NET and web development<br>🎯 Goals: To become a developer who can solve problems efficiently<br>🎲 Fun fact: I'm very helpful and when I'm interested in a subject I become extremely engaged.</p>
+<p align="left">🏫 Systems Analysis and Development at <a href="https://www.vemprafam.com.br/" target="_blank">FAM</a><br>📚 Currently learning .NET and web development<br>🎯 Goals: To become a developer who can solve problems efficiently<br>🎲 Fun fact: I'm very helpful and when I'm interested in a subject I become extremely engaged.</p>
 
 ###
 

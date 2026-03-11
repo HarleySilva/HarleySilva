@@ -1,7 +1,7 @@
 <h1 align="left">Hey 👋 What's up?</h1>
 
 <p align="left">
-My name is Harley, I'm 20 years old. I'm a Systems Analysis and Development student from Brazil 🇧🇷, and I'm constantly working to become the best version of myself.
+My name is Harley, I'm 21 years old. I'm a Systems Analysis and Development student from Brazil 🇧🇷, and I'm constantly working to become the best version of myself.
 </p>
 
 <h2 align="left">👨‍💻 About me</h2>
